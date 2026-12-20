@@ -1,0 +1,18 @@
+PRÁŠKY – návod pro tebe
+
+1) APPKA V TELEFONU
+   Otevři odkaz, který ti přišel:
+   - iPhone: v Safari → tlačítko Sdílet → „Přidat na plochu“
+   - Android: v Chrome → menu ⋮ → „Přidat na plochu“ / „Instalovat aplikaci“
+   Pak to máš na ploše jako ikonu a spouští se to jako normální appka.
+
+2) WIDGET NA PLOCHU (iPhone)
+   a) Stáhni z App Store zdarma aplikaci „Scriptable“.
+   b) Otevři Scriptable → vpravo nahoře „+“ → vlož celý obsah souboru prasky-widget.js.
+   c) Nahoře klepni na název skriptu a pojmenuj ho „Prášky“. Hotovo → Done.
+   d) Jednou ho spusť (▶) – ukáže náhled a zeptá se na povolení notifikací (povol, chodí připomínky).
+   e) Na ploše podrž prst → „Upravit“ → „+“ → najdi Scriptable → malý widget → Přidat.
+   f) Podrž prst na widgetu → „Upravit widget“ → Script: Prášky.
+   Klepnutí na widget = odškrtnuto. Widget je červený, dokud prášky nemáš, pak zežloutne.
+   (Po odškrtnutí se někdy přebarví až za chvilku – to dělá iOS.)
+   Nahoře ve skriptu jde nastavit „on/ona“ a časy připomínek.
